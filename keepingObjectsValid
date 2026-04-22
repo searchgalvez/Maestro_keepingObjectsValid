@@ -1,0 +1,32 @@
+class GameCharacter:
+    def __init__(self, name, health):
+        if health <= 0:
+            print('Really? your health has to be higher, making my job harder, *sigh*')
+            print("**Invalid health value health set to 100**")
+            print('There I fixed it for you!')
+            self.health = 100
+        else:
+            self.health = health
+        self.name = name
+
+noob = GameCharacter('Noob', -10)
+
+print(noob.name, "health:", noob.health)
+
+print('--------------------------')
+
+class Player:
+    def __init__(self, name, level):
+        if level < 1:
+            print('Again?!?!?!?! gotta fix this you as well!')
+            print('**level set to 1**')
+            self.level = 1
+        else:
+            self.level = level
+        self.name = name
+
+p1 = Player("Sergio", 0)
+p2 = Player("Wendy", 5)
+
+print(p1.name, p1.level)
+print(p2.name, p2.level)
